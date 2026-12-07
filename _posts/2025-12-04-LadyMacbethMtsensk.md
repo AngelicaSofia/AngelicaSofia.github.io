@@ -1,9 +1,9 @@
 ---
 layout: post
 collection: posts
-title: "Lady Macbeth of the Mtsensk District - Teatro La Scala"
+title: "Lady Macbeth of the Mtsensk District at Teatro La Scala"
 date: 2025-12-04 23:45:00
-description: "Inside La Scala: Lady Macbeth of the Mtsensk District, backstage insights and the power of Shostakovich’s opera"
+description: "Prima 2025. Inside La Scala: Lady Macbeth of the Mtsensk District, backstage insights and the power of Shostakovich’s opera"
 tags: Theatre Opera Collaboration Art Event Media
 categories: Culture
 thumbnail: assets/img/scala/ladymacbeth-icon.jpeg
