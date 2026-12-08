@@ -51,7 +51,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/courses/";
               },
-            },{id: "post-the-art-of-crossing-over",
+            },{id: "post-otello-at-teatro-la-scala",
+        
+          title: "Otello at Teatro La Scala",
+        
+        description: "Milan threatre celebrates with 2026 Prima the 50 years of RAI&#39;s historic broadcast through Verdi&#39;s powerful Shakespearean tragedy",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/Otello/";
+          
+        },
+      },{id: "post-the-art-of-crossing-over",
         
           title: "The Art of Crossing Over",
         
@@ -95,11 +106,11 @@ ninja.data = [{
             window.location.href = "/blog/2026/RedCrossHolympic/";
           
         },
-      },{id: "post-lady-macbeth-of-the-mtsensk-district-teatro-la-scala",
+      },{id: "post-lady-macbeth-of-the-mtsensk-district-at-teatro-la-scala",
         
-          title: "Lady Macbeth of the Mtsensk District - Teatro La Scala",
+          title: "Lady Macbeth of the Mtsensk District at Teatro La Scala",
         
-        description: "Inside La Scala: Lady Macbeth of the Mtsensk District, backstage insights and the power of Shostakovich’s opera",
+        description: "Prima 2025. Inside La Scala: Lady Macbeth of the Mtsensk District, backstage insights and the power of Shostakovich’s opera",
         section: "Posts",
         handler: () => {
           
